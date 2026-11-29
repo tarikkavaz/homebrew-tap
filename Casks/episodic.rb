@@ -1,6 +1,6 @@
 cask "episodic" do
-  version "0.1.5.30"
-  sha256 "cabf47502ecb8bddd5338bdbf435f73c2b2a646343c3660683a6d67916748cee"
+  version "0.1.5.31"
+  sha256 "562611c7893e700d4599671f01ed0481472775d6cff01e5fbf80d2c34602782c"
 
   url "https://casks.kavaz.org/episodic/Episodic-#{version}.zip"
   name "Episodic"
