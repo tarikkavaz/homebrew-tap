@@ -5,7 +5,7 @@ cask "posta" do
   url "https://casks.kavaz.org/posta/Posta-#{version}.zip"
   name "Posta"
   desc "Native Gmail client for multiple Google accounts"
-  homepage "https://github.com/tarikkavaz/Posta"
+  homepage "https://tarik.kavaz.org/apps/posta/"
 
   auto_updates true
   depends_on macos: :sonoma
