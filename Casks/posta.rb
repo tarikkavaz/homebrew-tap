@@ -1,6 +1,6 @@
 cask "posta" do
-  version "0.3.4"
-  sha256 "52380669334683a113991c8c026852b762aa9beddcf87d7eb5e109a163e979d8"
+  version "0.3.5"
+  sha256 "027f076f1c031f6a6df3e3235e4d8d879c2365599aad2312a3e1a87f87514f2d"
 
   url "https://casks.kavaz.org/posta/Posta-#{version}.zip"
   name "Posta"
