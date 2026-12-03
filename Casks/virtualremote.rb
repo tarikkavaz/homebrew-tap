@@ -1,6 +1,6 @@
 cask "virtualremote" do
-  version "0.4.1"
-  sha256 "ee60eeb22be5ac41efb8803b5856cd7675a7b3b0fe94f17decc805c6317761e2"
+  version "0.4.2"
+  sha256 "ccd810a4388b08016514a893cde16584f24af6438bcedd6013b01c5f4351f028"
 
   url "https://casks.kavaz.org/virtualremote/VirtualRemote-#{version}.zip"
   name "VirtualRemote"
