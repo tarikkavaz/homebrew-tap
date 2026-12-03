@@ -1,6 +1,6 @@
 cask "stabilisator" do
-  version "0.1.12"
-  sha256 "170bcb01c0f72fff8972e1aca438f1a1962a9848560d36b6280f9d2d1884e5ec"
+  version "0.1.13"
+  sha256 "d49d49a26ebd839424ff8ccbcbfdf58d4e22b38f56d3b775e7270c052994eb07"
 
   url "https://casks.kavaz.org/stabilisator/Stabilisator-#{version}.zip"
   name "Stabilisator"
