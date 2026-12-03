@@ -1,6 +1,6 @@
 cask "correctify" do
-  version "2.2.2"
-  sha256 "4c5cd2ff2960ffb165afd7e2ebb7a17ad2f28356e2a138238def7bfb39fbac97"
+  version "2.2.3"
+  sha256 "87e07884dbdc44bf295cdf38615093def8c549aac3741cfcae02a1c8dd5d83ac"
 
   url "https://casks.kavaz.org/correctify/Correctify-#{version}.zip"
   name "Correctify"
