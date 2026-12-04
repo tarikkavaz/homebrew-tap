@@ -4,7 +4,7 @@ cask "stabilisator" do
 
   url "https://casks.kavaz.org/stabilisator/Stabilisator-#{version}.zip"
   name "Stabilisator"
-  desc "Gentle system-wide dialogue leveling and volume control for the Mac menu bar"
+  desc "Gentle system-wide dialogue leveling and volume control for the menu bar"
   homepage "https://github.com/tarikkavaz/Stabilisator"
 
   auto_updates true
