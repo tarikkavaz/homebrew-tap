@@ -1,6 +1,6 @@
 cask "harbor" do
-  version "0.1.2"
-  sha256 "a169797026306cc3170684555529d20860c74c633c43d0674533ca616a781e0b"
+  version "0.1.3"
+  sha256 "6e0dcf1256d894e5e46ed8f0eb857144402dadde2e5d0e57e992ab6ee9e489d5"
 
   url "https://casks.kavaz.org/harbor/Harbor-#{version}.zip"
   name "Harbor"
