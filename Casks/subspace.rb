@@ -5,7 +5,7 @@ cask "subspace" do
   url "https://casks.kavaz.org/subspace/Subspace-#{version}.zip"
   name "Subspace"
   desc "Remote desktop client for Macs (Screen Sharing) and Linux or Windows (RDP)"
-  homepage "https://tarik.kavaz.org/"
+  homepage "https://tarik.kavaz.org/apps/subspace/"
 
   auto_updates true
   depends_on macos: :sequoia
