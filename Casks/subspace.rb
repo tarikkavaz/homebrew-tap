@@ -1,6 +1,6 @@
 cask "subspace" do
-  version "0.1.10"
-  sha256 "99e46589c24cef64019bdf491e9e7063a02776f79bed4470222e2e697c5da595"
+  version "0.1.11"
+  sha256 "f679e3fccd3176e4eed68d95f2b3544f006cbb405b6d0e3b95ca955f2680b847"
 
   url "https://casks.kavaz.org/subspace/Subspace-#{version}.zip"
   name "Subspace"
