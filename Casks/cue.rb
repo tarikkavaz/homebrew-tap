@@ -1,6 +1,6 @@
 cask "cue" do
-  version "0.1.15"
-  sha256 "5b7fa7d9d1a16f62f30038c0c1d8057dcdfe3daba211df05551b5caa5a8611b4"
+  version "0.1.16"
+  sha256 "dd296e523288c9e299b74a7b94a62b02b3c3c5719a48428417c6282cb7020c1c"
 
   url "https://casks.kavaz.org/cue/Cue-#{version}.zip"
   name "Cue"
