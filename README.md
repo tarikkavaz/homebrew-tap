@@ -51,3 +51,13 @@ brew install --cask tarikkavaz/tap/stabilisator
 ```
 
 Update with `brew upgrade --cask stabilisator`.
+
+## Dispatch
+
+Release CLI for Mac apps outside the App Store: sign, notarize, DMG, Sparkle appcast, upload and cask bump. Builds from source, needs Xcode 16 and macOS 15 or later. See [tarikkavaz/Dispatch](https://github.com/tarikkavaz/Dispatch).
+
+```sh
+brew install tarikkavaz/tap/dispatch
+```
+
+Update with `brew upgrade dispatch`.
