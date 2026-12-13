@@ -1,8 +1,8 @@
 class Dispatch < Formula
   desc "Release CLI for Mac apps: sign, notarize, DMG, Sparkle appcast, cask bump"
   homepage "https://github.com/tarikkavaz/Dispatch"
-  url "https://github.com/tarikkavaz/Dispatch/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "db09663f799e91466fecb01f3876ea387061a56752755badbbee845635b2992b"
+  url "https://github.com/tarikkavaz/Dispatch/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "64feb93acba07a830b24b62612c7a9d5ec3d08ac069413d6f5e31dca18b3447b"
   license "MIT"
   head "https://github.com/tarikkavaz/Dispatch.git", branch: "master"
 
