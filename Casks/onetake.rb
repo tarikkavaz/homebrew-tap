@@ -7,6 +7,7 @@ cask "onetake" do
   desc "Screen recorder with automatic zooms, smooth cursor and webcam"
   homepage "https://casks.kavaz.org/onetake/"
 
+  auto_updates true
   depends_on macos: :sequoia
 
   app "OneTake.app"
