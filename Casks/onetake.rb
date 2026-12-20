@@ -1,6 +1,6 @@
 cask "onetake" do
-  version "0.1.1.1"
-  sha256 "f12f4eb2d04e550639984ddefde216225571c6b5600123e7162535245db3d107"
+  version "0.2.0"
+  sha256 "735a49baa2d0794c050d50397f2820919464e7df1a54adfafb13d2503c0a7287"
 
   url "https://casks.kavaz.org/onetake/OneTake-#{version}.zip"
   name "OneTake"
