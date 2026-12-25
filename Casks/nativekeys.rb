@@ -1,6 +1,6 @@
 cask "nativekeys" do
-  version "0.2.12"
-  sha256 "2787e02ce0823fb096a6cd1c5e221e9e1666f1c585b6c3c6e60d20357909f2f4"
+  version "1.0.1"
+  sha256 "a790b83517c1f37bc119b6c31bcecf43aed305776bb20ba8151f3979d0097b61"
 
   url "https://casks.kavaz.org/nativekeys/NativeKeys-#{version}.zip"
   name "NativeKeys"
