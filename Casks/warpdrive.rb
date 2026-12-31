@@ -1,6 +1,6 @@
 cask "warpdrive" do
-  version "0.4.8"
-  sha256 "ae6120f38bb24785002d3e58ae1e8355ee4f1965eb48837f0fd971982c8c3dee"
+  version "0.4.8.1"
+  sha256 "dea8bea2b0fd2b61c26e648d090a956ffbe985921b4fa95cb9e24e6f7f221bfd"
 
   url "https://casks.kavaz.org/warpdrive/WarpDrive-#{version}.zip"
   name "WarpDrive"
